@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: code-server
-  version: "4.149.0"
+  version: "4.149.1"
 
 package:
   name: ${{ name|lower }}
@@ -12,17 +12,17 @@ source:
   - if: linux and x86_64
     then:
       url: https://github.com/coder/code-server/releases/download/v${{ version }}/code-server-${{ version }}-linux-amd64.tar.gz
-      sha256: 2a6afc1696d11214b03ac6114e7a46e87d6454efb022f9d5bee4d1fd10e510c1
+      sha256: 28d330e82b77898d1340e8cc1cd9a811b5e6134e321120a93ae8f92e0241e2fe
       target_directory: code-server
   - if: linux and aarch64
     then:
       url: https://github.com/coder/code-server/releases/download/v${{ version }}/code-server-${{ version }}-linux-arm64.tar.gz
-      sha256: f9b22c68c3a6a4ecacd06ff6ad800f2913af33c6c87dfa5715f0b54fedbc7067
+      sha256: 4892a40b95b68cf3b839dff4b4e73eba1dbf8fc574a485604f735b635ff655a1
       target_directory: code-server
   - if: osx and arm64
     then:
       url: https://github.com/coder/code-server/releases/download/v${{ version }}/code-server-${{ version }}-macos-arm64.tar.gz
-      sha256: 149f3ea2fe4bc0cb69999fc3e2eea746cb122f69f8e90042a1b30a47089766d2
+      sha256: 112626eba612c91fb6e145de6954d30da23541bbe0fbdff345ef344d780d9bc3
       target_directory: code-server
 
 build:
